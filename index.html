@@ -1,0 +1,1514 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>علي القطوي | مرشد ومستشار ومدرب ريادة الأعمال والاقتصاد الأخضر</title>
+    <meta name="description" content="الموقع الرسمي للمستشار والمدرب علي القطوي - الإرشاد والتوجيه، تحليل المشاريع الصغيرة، مشاريع الاقتصاد الأخضر، وبناء قدرات رواد الأعمال.">
+
+    <!-- خطوط عربية وإنجليزية عصرية: Cairo, Tajawal, Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- مكتبة Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- مكتبة Lucide للأيقونات -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        ar: ['Cairo', 'Tajawal', 'sans-serif'],
+                        en: ['Inter', 'Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        forest: {
+                            950: '#072219',
+                            900: '#0F3D2E',
+                            800: '#14533E',
+                            700: '#1A6B50',
+                        },
+                        emeraldBrand: '#16A34A',
+                        goldAccent: '#D97706',
+                        sageLight: '#F8FAF9',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تنسيقات عامة للخطوط والتمرير */
+        html[lang="ar"] body {
+            font-family: 'Cairo', 'Tajawal', sans-serif;
+        }
+        html[lang="en"] body {
+            font-family: 'Inter', 'Cairo', sans-serif;
+        }
+        body {
+            background-color: #F8FAF9;
+            color: #0F172A;
+            overflow-x: hidden;
+        }
+
+        /* شريط التنقل الزجاجي */
+        .glass-header {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+
+        /* قص احترافي دقيق للصورة الشخصية المرفقة 295713.jpg لإظهار البورتريه الدائري فقط بدون واجهة محرر الهاتف */
+        .avatar-crop-container {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            border-radius: 9999px;
+            overflow: hidden;
+            background: radial-gradient(circle at 50% 35%, #1e3a5f 0%, #0f172a 100%);
+        }
+        .avatar-crop-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* تكبير وإزاحة محسوبة لعزل الدائرة الداخلية في لقطة الشاشة وإبراز الوجه والبدلة بوضوح */
+            transform: scale(1.22);
+            object-position: 50% 36%;
+            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .avatar-crop-container:hover .avatar-crop-img {
+            transform: scale(1.27);
+        }
+
+        /* تأثيرات البطاقات */
+        .elevate-card {
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .elevate-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 30px -10px rgba(15, 61, 46, 0.10);
+            border-color: #16A34A;
+        }
+
+        /* إخفاء شريط التمرير للفلاتر في الجوال */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* حركة نبض خفيفة لزر الواتساب العائم */
+        @keyframes softPulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.45); }
+            50% { box-shadow: 0 0 0 12px rgba(22, 163, 74, 0); }
+        }
+        .whatsapp-float {
+            animation: softPulse 2.8s infinite;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-[#0F3D2E] selection:text-white">
+
+    <!-- ==================== 1. شريط التنقل العلوي (Navbar) ==================== -->
+    <header class="sticky top-0 z-50 glass-header border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- الشعار النصي والرمز -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#0F3D2E] to-[#16A34A] text-white flex items-center justify-center font-black text-lg shadow-md group-hover:scale-105 transition-transform">
+                        <span data-i18n="logoInitials">ع ق</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-extrabold text-lg text-slate-900 leading-tight" data-i18n="brandName">علي القطوي</span>
+                        <span class="text-xs font-bold text-[#16A34A]" data-i18n="brandTagline">إرشاد • استشارات • اقتصاد أخضر</span>
+                    </div>
+                </a>
+
+                <!-- روابط الأقسام لسطح المكتب -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-bold text-slate-600">
+                    <a href="#about" class="hover:text-[#0F3D2E] transition-colors" data-i18n="navAbout">نبذة والمنهجية</a>
+                    <a href="#impact" class="hover:text-[#0F3D2E] transition-colors" data-i18n="navImpact">الأثر</a>
+                    <a href="#services" class="hover:text-[#0F3D2E] transition-colors" data-i18n="navServices">الخدمات</a>
+                    <a href="#portfolio" class="hover:text-[#0F3D2E] transition-colors" data-i18n="navPortfolio">المشاريع والأعمال</a>
+                    <a href="#contact" class="hover:text-[#0F3D2E] transition-colors" data-i18n="navContact">تواصل معي</a>
+                </nav>
+
+                <!-- أزرار التحكم (تبديل اللغة، نسخ الرابط، واتساب) -->
+                <div class="hidden sm:flex items-center gap-2.5">
+                    <!-- زر تبديل اللغة AR / EN -->
+                    <button id="lang-toggle-btn" onclick="toggleLanguage()" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 hover:border-[#16A34A] text-slate-800 text-xs font-extrabold transition-all" title="Switch Language / تغيير اللغة">
+                        <i data-lucide="languages" class="w-4 h-4 text-[#0F3D2E]"></i>
+                        <span id="lang-label">English</span>
+                    </button>
+
+                    <!-- زر نسخ الرابط -->
+                    <button onclick="copyPageLink()" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 hover:border-[#16A34A] text-slate-700 text-xs font-bold transition-all" title="نسخ رابط الصفحة">
+                        <i data-lucide="link" class="w-4 h-4 text-[#16A34A]"></i>
+                        <span data-i18n="copyBtn">نسخ الرابط</span>
+                    </button>
+
+                    <!-- زر واتساب سريع -->
+                    <a href="https://wa.me/967777578260" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#0F3D2E] hover:bg-[#14533E] text-white text-xs sm:text-sm font-bold shadow-sm transition-all">
+                        <i data-lucide="message-circle" class="w-4 h-4 text-emerald-300"></i>
+                        <span data-i18n="navWhatsapp">واتساب مباشر</span>
+                    </a>
+                </div>
+
+                <!-- أزرار الجوال (تبديل اللغة + القائمة) -->
+                <div class="flex lg:hidden items-center gap-2">
+                    <button onclick="toggleLanguage()" class="px-3 py-2 rounded-xl border border-slate-200 bg-white text-xs font-extrabold text-slate-800">
+                        <span id="lang-label-mobile">EN</span>
+                    </button>
+                    <button id="mobile-menu-btn" class="p-2.5 rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-slate-100" aria-label="القائمة">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- قائمة الجوال المنسدلة -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-1.5 shadow-xl">
+            <a href="#about" class="block px-4 py-3 rounded-xl text-sm font-bold text-slate-700 hover:bg-emerald-50 hover:text-[#0F3D2E]" data-i18n="navAboutMob">01. نبذة ومنهجية الإرشاد</a>
+            <a href="#impact" class="block px-4 py-3 rounded-xl text-sm font-bold text-slate-700 hover:bg-emerald-50 hover:text-[#0F3D2E]" data-i18n="navImpactMob">02. أرقام الأثر الميداني</a>
+            <a href="#services" class="block px-4 py-3 rounded-xl text-sm font-bold text-slate-700 hover:bg-emerald-50 hover:text-[#0F3D2E]" data-i18n="navServicesMob">03. الخدمات الاستشارية والتدريبية</a>
+            <a href="#portfolio" class="block px-4 py-3 rounded-xl text-sm font-bold text-slate-700 hover:bg-emerald-50 hover:text-[#0F3D2E]" data-i18n="navPortfolioMob">04. معرض المشاريع والأعمال</a>
+            <a href="#contact" class="block px-4 py-3 rounded-xl text-sm font-bold text-slate-700 hover:bg-emerald-50 hover:text-[#0F3D2E]" data-i18n="navContactMob">05. تواصل معي واحجز استشارة</a>
+            <div class="pt-3 grid grid-cols-2 gap-2">
+                <button onclick="copyPageLink()" class="justify-center inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-slate-200 text-slate-700 text-xs font-bold">
+                    <i data-lucide="link" class="w-4 h-4 text-[#16A34A]"></i>
+                    <span data-i18n="copyBtn">نسخ الرابط</span>
+                </button>
+                <a href="https://wa.me/967777578260" target="_blank" rel="noopener noreferrer" class="justify-center inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-[#0F3D2E] text-white text-xs font-bold">
+                    <i data-lucide="message-circle" class="w-4 h-4 text-emerald-300"></i>
+                    <span>777578260</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. الواجهة الرئيسية (Hero Section) ==================== -->
+    <section class="relative pt-12 pb-16 lg:pt-20 lg:pb-24 overflow-hidden bg-gradient-to-b from-emerald-50/70 via-white to-[#F8FAF9] border-b border-slate-200/70">
+        <!-- عناصر زخرفية ناعمة -->
+        <div class="absolute top-0 right-0 -translate-y-16 translate-x-16 w-[28rem] h-[28rem] bg-emerald-200/25 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 translate-y-16 -translate-x-16 w-96 h-96 bg-amber-200/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- العمود النصي (7 أعمدة) -->
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- شارة التوفر الخضراء -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-[#0F3D2E]/5 border border-[#0F3D2E]/15 text-[#0F3D2E] text-xs sm:text-sm font-bold">
+                        <span class="relative flex h-2.5 w-2.5">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#16A34A] opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#16A34A]"></span>
+                        </span>
+                        <span data-i18n="heroBadge">متاح للإرشاد الفردي، الاستشارات، وتنفيذ البرامج التدريبية</span>
+                    </div>
+
+                    <!-- الاسم والمسمى المهني -->
+                    <div class="space-y-3">
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight">
+                            <span data-i18n="heroFirstName">علي</span> <span class="text-[#0F3D2E]" data-i18n="heroLastName">القطوي</span>
+                        </h1>
+                        <p class="text-lg sm:text-xl lg:text-2xl font-extrabold text-[#16A34A] leading-relaxed" data-i18n="heroSubtitle">
+                            مرشد، ومستشار، ومدرب في ريادة الأعمال والمشاريع الصغيرة ومشاريع الاقتصاد الأخضر
+                        </p>
+                    </div>
+
+                    <!-- النبذة التعريفية -->
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl" data-i18n="heroDesc">
+                        أساعد رواد الأعمال، والمبادرات الشبابية، والحاضنات والمنظمات الداعمة على تحويل الأفكار الريادية والمشاريع الخضراء إلى مشاريع مستدامة وقابلة للنمو، عبر التحليل المعمّق، والإرشاد التطبيقي، والتدريب المتخصص.
+                    </p>
+
+                    <!-- أزرار الدعوة لاتخاذ إجراء (CTAs) -->
+                    <div class="pt-2 flex flex-wrap items-center gap-4">
+                        <a href="https://wa.me/967777578260?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3.%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D9%82%D8%B7%D9%88%D9%8A%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%2F%20%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-[#0F3D2E] hover:bg-[#14533E] text-white font-extrabold text-sm sm:text-base shadow-lg shadow-[#0F3D2E]/20 transition-all hover:-translate-y-0.5">
+                            <i data-lucide="message-circle" class="w-5 h-5 text-emerald-300"></i>
+                            <span data-i18n="heroCtaPrimary">تواصل عبر واتساب</span>
+                        </a>
+                        <a href="#services" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-white hover:bg-emerald-50 text-slate-800 border border-slate-200 hover:border-[#16A34A] font-bold text-sm sm:text-base transition-all">
+                            <span data-i18n="heroCtaSecondary">استعرض الأثر والخدمات</span>
+                            <i data-lucide="arrow-down" class="w-4 h-4 text-[#0F3D2E]"></i>
+                        </a>
+                    </div>
+
+                    <!-- مؤشرات ثقة سريعة -->
+                    <div class="pt-6 border-t border-slate-200/80 grid grid-cols-3 gap-4 max-w-lg">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-[#0F3D2E]">15</div>
+                            <div class="text-xs font-bold text-slate-500" data-i18n="heroStat1">مشروعاً في الإرشاد المباشر</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-[#16A34A]">+200</div>
+                            <div class="text-xs font-bold text-slate-500" data-i18n="heroStat2">رائد أعمال أونلاين</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-[#D97706]">5</div>
+                            <div class="text-xs font-bold text-slate-500" data-i18n="heroStat3">مجموعات إرشادية متكاملة</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- العمود البصري (5 أعمدة): الصورة الشخصية الدائرية المقصوصة بدقة -->
+                <div class="lg:col-span-5 flex flex-col items-center">
+                    <div class="relative w-72 h-72 sm:w-80 sm:h-80 lg:w-[22rem] lg:h-[22rem]">
+                        <!-- هالة خلفية متدرجة -->
+                        <div class="absolute -inset-3 rounded-full bg-gradient-to-tr from-[#0F3D2E] via-[#16A34A] to-[#D97706] opacity-20 blur-md"></div>
+                        
+                        <!-- حلقة الإطار الخارجي -->
+                        <div class="relative w-full h-full rounded-full p-2 bg-white shadow-2xl border border-slate-200/80">
+                            <div class="avatar-crop-container ring-4 ring-[#0F3D2E]/10">
+                                <img 
+                                    src="295713.jpg" 
+                                    alt="علي القطوي - مرشد ومستشار ومدرب ريادة الأعمال والاقتصاد الأخضر" 
+                                    class="avatar-crop-img"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/500x500/0F3D2E/FFFFFF?text=Ali+Al-Qatwi';"
+                                >
+                            </div>
+                        </div>
+
+                        <!-- شارة عائمة 1: الاقتصاد الأخضر -->
+                        <div class="absolute -bottom-2 right-2 sm:right-4 bg-white rounded-2xl px-4 py-2.5 shadow-xl border border-slate-100 flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-xl bg-emerald-50 text-[#16A34A] flex items-center justify-center shrink-0">
+                                <i data-lucide="sprout" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs font-black text-slate-900" data-i18n="badgeGreenTitle">9 مشاريع خضراء</div>
+                                <div class="text-[11px] font-semibold text-slate-500" data-i18n="badgeGreenSub">إرشاد وتطوير مستدام</div>
+                            </div>
+                        </div>
+
+                        <!-- شارة عائمة 2: المشاريع الريادية -->
+                        <div class="absolute top-4 -left-2 sm:-left-4 bg-[#0F3D2E] text-white rounded-2xl px-3.5 py-2 shadow-xl border border-emerald-700/50 flex items-center gap-2">
+                            <i data-lucide="award" class="w-4 h-4 text-amber-400"></i>
+                            <span class="text-xs font-bold" data-i18n="badgeExp">خبرة ميدانية واستشارية</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- شريط الجهات والحاضنات الشريكة -->
+            <div class="mt-16 pt-10 border-t border-slate-200/80">
+                <p class="text-center text-xs sm:text-sm font-extrabold text-slate-500 mb-6 tracking-wide" data-i18n="partnersTitle">
+                    جهات وحاضنات أعمال وبرامج تنموية تم التعاون والعمل معها
+                </p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="flex items-center justify-center gap-3 p-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-[#16A34A] transition-all">
+                        <div class="w-9 h-9 rounded-xl bg-[#0F3D2E]/10 text-[#0F3D2E] flex items-center justify-center shrink-0">
+                            <i data-lucide="award" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-extrabold text-slate-800 text-sm sm:text-base" data-i18n="partner1">مؤسسة ريادة</span>
+                    </div>
+                    <div class="flex items-center justify-center gap-3 p-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-[#16A34A] transition-all">
+                        <div class="w-9 h-9 rounded-xl bg-[#0F3D2E]/10 text-[#0F3D2E] flex items-center justify-center shrink-0">
+                            <i data-lucide="building-2" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-extrabold text-slate-800 text-sm sm:text-base" data-i18n="partner2">حاضنة بناء</span>
+                    </div>
+                    <div class="flex items-center justify-center gap-3 p-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-[#16A34A] transition-all">
+                        <div class="w-9 h-9 rounded-xl bg-[#0F3D2E]/10 text-[#0F3D2E] flex items-center justify-center shrink-0">
+                            <i data-lucide="landmark" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-extrabold text-slate-800 text-sm sm:text-base" data-i18n="partner3">بنك الأمل</span>
+                    </div>
+                    <div class="flex items-center justify-center gap-3 p-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-[#16A34A] transition-all">
+                        <div class="w-9 h-9 rounded-xl bg-emerald-50 text-[#16A34A] flex items-center justify-center shrink-0">
+                            <i data-lucide="leaf" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-extrabold text-slate-800 text-sm sm:text-base" data-i18n="partner4">برامج الاقتصاد الأخضر</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. قسم 01 — من أنا والمنهجية (About & Methodology) ==================== -->
+    <section id="about" class="py-20 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- ترويسة القسم -->
+            <div class="max-w-3xl mb-14">
+                <div class="inline-flex items-center gap-2 text-[#0F3D2E] font-extrabold text-sm mb-2">
+                    <span class="px-2.5 py-0.5 rounded-md bg-emerald-100 text-[#0F3D2E]">01</span>
+                    <span data-i18n="sec01Tag">من أنا ومنهجيتي في الإرشاد</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900" data-i18n="sec01Title">
+                    منهجية تطبيقية تجمع بين تحليل المشاريع والمرافقة المستمرة
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <!-- العمود الأيمن: القصة المهنية والمؤهلات (7 أعمدة) -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="bg-white rounded-3xl border border-slate-200 p-7 sm:p-9 shadow-sm space-y-5">
+                        <p class="text-slate-700 text-base sm:text-lg leading-relaxed" data-i18n="aboutP1">
+                            أعمل كمرشد ومستشار ومدرب متخصص في <strong>تمكين رواد الأعمال وأصحاب المشاريع الصغيرة</strong>، مع تركيز خاص على <strong>مشاريع الاقتصاد الأخضر</strong> والمبادرات المستدامة ذات الأثر البيئي والاقتصادي الملموس.
+                        </p>
+                        <p class="text-slate-600 text-base leading-relaxed" data-i18n="aboutP2">
+                            ترتكز منهجيتي على تشخيص واقع كل مشروع بدقة، وتفكيك التحديات الإدارية والتشغيلية والتسويقية، وتقديم التدريب العملي في <strong>إدارة المشاريع، ريادة الأعمال، والاقتصاد الأخضر</strong> سواء عبر المرافقة الميدانية المباشرة أو الجلسات التفاعلية عبر الإنترنت (أونلاين).
+                        </p>
+
+                        <!-- وسوم مجالات الخبرة -->
+                        <div class="pt-4 border-t border-slate-100">
+                            <h3 class="text-sm font-extrabold text-slate-900 mb-3" data-i18n="skillsTitle">مجالات التخصص والخبرة:</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3.5 py-1.5 rounded-xl bg-emerald-50 text-[#0F3D2E] border border-emerald-200/80 text-xs sm:text-sm font-bold" data-i18n="skill1">تحليل المشاريع الصغيرة</span>
+                                <span class="px-3.5 py-1.5 rounded-xl bg-emerald-50 text-[#0F3D2E] border border-emerald-200/80 text-xs sm:text-sm font-bold" data-i18n="skill2">مشاريع الاقتصاد الأخضر</span>
+                                <span class="px-3.5 py-1.5 rounded-xl bg-slate-100 text-slate-800 text-xs sm:text-sm font-bold" data-i18n="skill3">إدارة المشاريع</span>
+                                <span class="px-3.5 py-1.5 rounded-xl bg-slate-100 text-slate-800 text-xs sm:text-sm font-bold" data-i18n="skill4">نماذج الأعمال ودراسة الجدوى</span>
+                                <span class="px-3.5 py-1.5 rounded-xl bg-slate-100 text-slate-800 text-xs sm:text-sm font-bold" data-i18n="skill5">تأهيل الرياديين للمنح والتمويل</span>
+                                <span class="px-3.5 py-1.5 rounded-xl bg-slate-100 text-slate-800 text-xs sm:text-sm font-bold" data-i18n="skill6">التدريب الحضوري والأونلاين</span>
+                            </div>
+                        </div>
+
+                        <!-- ملخص المؤهلات والاعتمادات + ملاحظة السيرة الذاتية -->
+                        <div class="pt-5 border-t border-slate-100">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                                <h3 class="text-sm font-extrabold text-slate-900 flex items-center gap-2">
+                                    <i data-lucide="file-badge" class="w-4 h-4 text-[#D97706]"></i>
+                                    <span data-i18n="qualTitle">المؤهلات والاعتمادات المهنية</span>
+                                </h3>
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-amber-50 border border-amber-200/80 text-amber-900 text-xs font-bold" data-i18n="cvNoteBadge">
+                                    السيرة الذاتية ونسخ الشهادات الرسمية متاحة عند الطلب
+                                </span>
+                            </div>
+                            <ul class="space-y-2 text-sm text-slate-600">
+                                <li class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#16A34A] shrink-0 mt-1"></i>
+                                    <span data-i18n="qual1">اعتمادات وخبرات متخصصة في إدارة المشاريع، ريادة الأعمال، وتطوير نماذج الأعمال للمشاريع الصغيرة.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#16A34A] shrink-0 mt-1"></i>
+                                    <span data-i18n="qual2">خبرة استشارية وتدريبية معتمدة في توجيه المشاريع الخضراء والاستدامة البيئية بالتعاون مع الحاضنات.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- العمود الأيسر: منهجية الإرشاد التطبيقي بعقد لمدة عامين (5 أعمدة) -->
+                <div class="lg:col-span-5">
+                    <div class="bg-gradient-to-br from-[#072219] via-[#0F3D2E] to-[#14533E] text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-36 h-36 bg-emerald-400/10 rounded-full -translate-x-10 -translate-y-10 pointer-events-none"></div>
+                        
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-white/10 border border-white/15 text-emerald-200 text-xs font-bold mb-4">
+                            <i data-lucide="calendar-range" class="w-4 h-4 text-amber-400"></i>
+                            <span data-i18n="methodBadge">منهجية الإرشاد التطبيقي (عقد لمدة عامين)</span>
+                        </div>
+                        
+                        <h3 class="text-xl sm:text-2xl font-black mb-3" data-i18n="methodTitle">
+                            نموذج المجموعات الإرشادية المكثفة
+                        </h3>
+                        <p class="text-emerald-100/90 text-sm leading-relaxed mb-6" data-i18n="methodDesc">
+                            تنفيذ برنامج إرشاد وتدريب منظم في <strong>إدارة المشاريع، ريادة الأعمال، والاقتصاد الأخضر</strong> وفق خطة زمنية دقيقة لضمان أقصى أثر لكل رائد أعمال:
+                        </p>
+
+                        <!-- معادلة 5 مجموعات × 3 أشهر × 3 رواد = 15 رائد أعمال -->
+                        <div class="space-y-3.5">
+                            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/10 border border-white/10">
+                                <div class="w-12 h-12 rounded-xl bg-[#16A34A] text-white font-black text-xl flex items-center justify-center shrink-0 shadow-md">
+                                    5
+                                </div>
+                                <div>
+                                    <div class="font-extrabold text-sm sm:text-base" data-i18n="step1Title">مجموعات إرشادية وتدريبية</div>
+                                    <div class="text-xs text-emerald-200" data-i18n="step1Sub">نُفذت بنجاح على مدار عقد لمدة عامين</div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/10 border border-white/10">
+                                <div class="w-12 h-12 rounded-xl bg-[#D97706] text-white font-black text-xl flex items-center justify-center shrink-0 shadow-md">
+                                    3
+                                </div>
+                                <div>
+                                    <div class="font-extrabold text-sm sm:text-base" data-i18n="step2Title">أشهر مرافقة لكل مجموعة</div>
+                                    <div class="text-xs text-emerald-200" data-i18n="step2Sub">جلسات أسبوعية وتحليل مستمر لتطور الأداء</div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/10 border border-white/10">
+                                <div class="w-12 h-12 rounded-xl bg-white text-[#0F3D2E] font-black text-xl flex items-center justify-center shrink-0 shadow-md">
+                                    3
+                                </div>
+                                <div>
+                                    <div class="font-extrabold text-sm sm:text-base" data-i18n="step3Title">رواد أعمال في كل مجموعة</div>
+                                    <div class="text-xs text-emerald-200" data-i18n="step3Sub">بإجمالي 15 رائد أعمال (9 خضراء + 6 ريادية)</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. قسم 02 — أرقام الأثر (Impact Metrics) ==================== -->
+    <section id="impact" class="py-20 lg:py-24 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-14">
+                <div class="inline-flex items-center gap-2 text-[#0F3D2E] font-extrabold text-sm mb-2">
+                    <span class="px-2.5 py-0.5 rounded-md bg-emerald-100 text-[#0F3D2E]">02</span>
+                    <span data-i18n="sec02Tag">أرقام الأثر والنتائج</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900" data-i18n="sec02Title">
+                    مؤشرات حقيقية تعكس الأثر الميداني والرقمي
+                </h2>
+            </div>
+
+            <!-- شبكة العدادات الأربع -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+                <!-- بطاقة 1: 15 رائد أعمال -->
+                <div class="elevate-card bg-[#F8FAF9] rounded-3xl border border-slate-200 p-7 relative overflow-hidden">
+                    <div class="w-12 h-12 rounded-2xl bg-[#0F3D2E] text-white flex items-center justify-center mb-5 shadow-sm">
+                        <i data-lucide="user-check" class="w-6 h-6"></i>
+                    </div>
+                    <div class="text-4xl sm:text-5xl font-black text-[#0F3D2E] mb-2 counter-num" data-target="15">15</div>
+                    <div class="font-extrabold text-slate-900 text-base mb-1" data-i18n="metric1Title">رائد أعمال (إرشاد مباشر)</div>
+                    <p class="text-xs font-semibold text-slate-600" data-i18n="metric1Sub">9 مشاريع اقتصاد أخضر + 6 مشاريع ريادية</p>
+                </div>
+
+                <!-- بطاقة 2: 5 مجموعات -->
+                <div class="elevate-card bg-[#F8FAF9] rounded-3xl border border-slate-200 p-7 relative overflow-hidden">
+                    <div class="w-12 h-12 rounded-2xl bg-[#D97706] text-white flex items-center justify-center mb-5 shadow-sm">
+                        <i data-lucide="layers" class="w-6 h-6"></i>
+                    </div>
+                    <div class="text-4xl sm:text-5xl font-black text-[#D97706] mb-2 counter-num" data-target="5">5</div>
+                    <div class="font-extrabold text-slate-900 text-base mb-1" data-i18n="metric2Title">مجموعات إرشادية متكاملة</div>
+                    <p class="text-xs font-semibold text-slate-600" data-i18n="metric2Sub">3 أشهر لكل مجموعة × 3 رواد أعمال</p>
+                </div>
+
+                <!-- بطاقة 3: +200 رائد أعمال أونلاين -->
+                <div class="elevate-card bg-[#F8FAF9] rounded-3xl border border-slate-200 p-7 relative overflow-hidden">
+                    <div class="w-12 h-12 rounded-2xl bg-[#16A34A] text-white flex items-center justify-center mb-5 shadow-sm">
+                        <i data-lucide="globe" class="w-6 h-6"></i>
+                    </div>
+                    <div class="text-4xl sm:text-5xl font-black text-[#16A34A] mb-2 counter-num" data-target="200" data-prefix="+">+200</div>
+                    <div class="font-extrabold text-slate-900 text-base mb-1" data-i18n="metric3Title">رائد أعمال أونلاين</div>
+                    <p class="text-xs font-semibold text-slate-600" data-i18n="metric3Sub">مستفيدون في برامج التدريب والإرشاد عن بُعد</p>
+                </div>
+
+                <!-- بطاقة 4: 4 مسارات -->
+                <div class="elevate-card bg-[#F8FAF9] rounded-3xl border border-slate-200 p-7 relative overflow-hidden">
+                    <div class="w-12 h-12 rounded-2xl bg-slate-800 text-white flex items-center justify-center mb-5 shadow-sm">
+                        <i data-lucide="compass" class="w-6 h-6"></i>
+                    </div>
+                    <div class="text-4xl sm:text-5xl font-black text-slate-900 mb-2 counter-num" data-target="4">4</div>
+                    <div class="font-extrabold text-slate-900 text-base mb-1" data-i18n="metric4Title">مسارات استشارية وتدريبية</div>
+                    <p class="text-xs font-semibold text-slate-600" data-i18n="metric4Sub">إرشاد، تحليل، اقتصاد أخضر، وبناء قدرات</p>
+                </div>
+            </div>
+
+            <!-- شريط تفصيل المشاريع الـ 15 المُرشدة مباشرة -->
+            <div class="bg-[#F8FAF9] rounded-3xl border border-slate-200 p-7 sm:p-9">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-5">
+                    <div>
+                        <h3 class="text-lg sm:text-xl font-extrabold text-slate-900" data-i18n="breakdownTitle">
+                            توزيع المشاريع في برنامج الإرشاد والتوجيه المباشر (15 مشروعاً)
+                        </h3>
+                        <p class="text-sm text-slate-500 mt-1" data-i18n="breakdownSub">
+                            تركيز استراتيجي على مشاريع الاقتصاد الأخضر المستدامة بنسبة 60% إلى جانب المشاريع الريادية بنسبة 40%
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm font-extrabold">
+                        <span class="inline-flex items-center gap-2 text-[#0F3D2E] bg-emerald-100/80 px-3 py-1.5 rounded-xl">
+                            <span class="w-3 h-3 rounded-full bg-[#16A34A]"></span>
+                            <span data-i18n="greenShare">9 مشاريع اقتصاد أخضر (60%)</span>
+                        </span>
+                        <span class="inline-flex items-center gap-2 text-amber-900 bg-amber-100/80 px-3 py-1.5 rounded-xl">
+                            <span class="w-3 h-3 rounded-full bg-[#D97706]"></span>
+                            <span data-i18n="startupShare">6 مشاريع ريادية (40%)</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- شريط النسبة البصري -->
+                <div class="w-full h-5 bg-slate-200/80 rounded-full overflow-hidden flex p-1">
+                    <div class="bg-gradient-to-l from-[#0F3D2E] to-[#16A34A] h-full rounded-full transition-all duration-700" style="width: 60%;"></div>
+                    <div class="bg-[#D97706] h-full rounded-full mx-1 transition-all duration-700" style="width: 40%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. قسم 03 — الخدمات (Services) ==================== -->
+    <section id="services" class="py-20 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+                <div>
+                    <div class="inline-flex items-center gap-2 text-[#0F3D2E] font-extrabold text-sm mb-2">
+                        <span class="px-2.5 py-0.5 rounded-md bg-emerald-100 text-[#0F3D2E]">03</span>
+                        <span data-i18n="sec03Tag">الخدمات الاستشارية والتدريبية</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-black text-slate-900" data-i18n="sec03Title">
+                        كيف أساعد رواد الأعمال والحاضنات والمنظمات؟
+                    </h2>
+                </div>
+                <p class="text-slate-600 text-sm sm:text-base max-w-md" data-i18n="sec03Desc">
+                    أربعة مسارات متكاملة صُممت لنقل المشاريع من مرحلة الفكرة أو التعثر إلى الاستقرار والنمو المستدام.
+                </p>
+            </div>
+
+            <!-- 4 بطاقات مرقمة -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+                
+                <!-- 01 -->
+                <div class="elevate-card bg-white rounded-3xl border border-slate-200 p-7 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-[#0F3D2E] text-white flex items-center justify-center shadow-sm">
+                                <i data-lucide="compass" class="w-7 h-7"></i>
+                            </div>
+                            <span class="text-4xl font-black text-slate-200 select-none">01</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-3" data-i18n="srv1Title">
+                            الإرشاد وتوجيه رواد الأعمال
+                        </h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6" data-i18n="srv1Desc">
+                            مرافقة أصحاب المشاريع الصغيرة والناشئة عبر جلسات إرشادية فردية ومجموعات منظمة لتشخيص التحديات، تصحيح المسار التشغيلي، وبناء خارطة طريق واضحة للنمو.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2 text-xs font-bold text-[#0F3D2E]">
+                        <span class="bg-emerald-50 px-3 py-1.5 rounded-lg" data-i18n="srv1Tag1">جلسات فردية ومجموعات</span>
+                        <span class="bg-emerald-50 px-3 py-1.5 rounded-lg" data-i18n="srv1Tag2">متابعة الأداء ربع السنوي</span>
+                    </div>
+                </div>
+
+                <!-- 02 -->
+                <div class="elevate-card bg-white rounded-3xl border border-slate-200 p-7 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-[#14533E] text-white flex items-center justify-center shadow-sm">
+                                <i data-lucide="line-chart" class="w-7 h-7"></i>
+                            </div>
+                            <span class="text-4xl font-black text-slate-200 select-none">02</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-3" data-i18n="srv2Title">
+                            الاستشارات وتحليل المشاريع
+                        </h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6" data-i18n="srv2Desc">
+                            تقييم الأفكار والمشاريع القائمة، إعداد وتطوير نماذج الأعمال (BMC)، وتحليل الجوانب المالية والتسويقية لرفع جاهزية المشاريع للحصول على المنح والتمويل.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2 text-xs font-bold text-[#0F3D2E]">
+                        <span class="bg-emerald-50 px-3 py-1.5 rounded-lg" data-i18n="srv2Tag1">تحليل الجدوى ونماذج الأعمال</span>
+                        <span class="bg-emerald-50 px-3 py-1.5 rounded-lg" data-i18n="srv2Tag2">تقييم الجاهزية للتمويل</span>
+                    </div>
+                </div>
+
+                <!-- 03 -->
+                <div class="elevate-card bg-white rounded-3xl border border-slate-200 p-7 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-[#16A34A] text-white flex items-center justify-center shadow-sm">
+                                <i data-lucide="sprout" class="w-7 h-7"></i>
+                            </div>
+                            <span class="text-4xl font-black text-slate-200 select-none">03</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-3" data-i18n="srv3Title">
+                            تطوير مشاريع الاقتصاد الأخضر
+                        </h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6" data-i18n="srv3Desc">
+                            دعم وتوجيه المشاريع الصديقة للبيئة والمستدامة (مثل الزراعة المائية، الفطر، الكمبوست، منتجات النحل، وإعادة التدوير) وربطها بسلاسل القيمة والأسواق.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2 text-xs font-bold text-[#0F3D2E]">
+                        <span class="bg-emerald-50 px-3 py-1.5 rounded-lg" data-i18n="srv3Tag1">الاستدامة البيئية</span>
+                        <span class="bg-emerald-50 px-3 py-1.5 rounded-lg" data-i18n="srv3Tag2">سلاسل القيمة الخضراء</span>
+                    </div>
+                </div>
+
+                <!-- 04 -->
+                <div class="elevate-card bg-white rounded-3xl border border-slate-200 p-7 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-[#D97706] text-white flex items-center justify-center shadow-sm">
+                                <i data-lucide="presentation" class="w-7 h-7"></i>
+                            </div>
+                            <span class="text-4xl font-black text-slate-200 select-none">04</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-3" data-i18n="srv4Title">
+                            التدريب وبناء القدرات
+                        </h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6" data-i18n="srv4Desc">
+                            تصميم وتنفيذ برامج تدريبية تفاعلية (حضورية وأونلاين) في إدارة المشاريع، ريادة الأعمال، الاقتصاد الأخضر، وتأهيل الرياديين للعرض أمام لجان التحكيم.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2 text-xs font-bold text-amber-900">
+                        <span class="bg-amber-50 px-3 py-1.5 rounded-lg" data-i18n="srv4Tag1">إدارة المشاريع وريادة الأعمال</span>
+                        <span class="bg-amber-50 px-3 py-1.5 rounded-lg" data-i18n="srv4Tag2">تدريب حضوري وأونلاين</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. قسم 04 — معرض الأعمال ونماذج المشاريع (Portfolio) ==================== -->
+    <section id="portfolio" class="py-20 lg:py-24 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
+                <div>
+                    <div class="inline-flex items-center gap-2 text-[#0F3D2E] font-extrabold text-sm mb-2">
+                        <span class="px-2.5 py-0.5 rounded-md bg-emerald-100 text-[#0F3D2E]">04</span>
+                        <span data-i18n="sec04Tag">معرض الأعمال ونماذج المشاريع</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-black text-slate-900" data-i18n="sec04Title">
+                        نماذج من المشاريع المُرشدة والبرامج التدريبية
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl" data-i18n="sec04Desc">
+                        استعرض نماذج من المشاريع الخضراء والريادية التي تمت مرافقتها، مع مساحات مهيأة لإضافة صور التقارير الميدانية مستقبلاً.
+                    </p>
+                </div>
+
+                <!-- أزرار التصفية التفاعلية -->
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 lg:pb-0">
+                    <button onclick="filterPortfolio('all', this)" class="filter-btn px-4 py-2.5 rounded-xl bg-[#0F3D2E] text-white text-xs sm:text-sm font-bold whitespace-nowrap transition-all" data-i18n="filterAll">
+                        الكل (6)
+                    </button>
+                    <button onclick="filterPortfolio('green', this)" class="filter-btn px-4 py-2.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-emerald-50 text-xs sm:text-sm font-bold whitespace-nowrap transition-all" data-i18n="filterGreen">
+                        مشاريع الاقتصاد الأخضر
+                    </button>
+                    <button onclick="filterPortfolio('startup', this)" class="filter-btn px-4 py-2.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-emerald-50 text-xs sm:text-sm font-bold whitespace-nowrap transition-all" data-i18n="filterStartup">
+                        المشاريع الريادية
+                    </button>
+                    <button onclick="filterPortfolio('training', this)" class="filter-btn px-4 py-2.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-emerald-50 text-xs sm:text-sm font-bold whitespace-nowrap transition-all" data-i18n="filterTraining">
+                        التدريب والإرشاد
+                    </button>
+                </div>
+            </div>
+
+            <!-- شبكة البطاقات الست -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                
+                <!-- 1. الزراعة المائية الهيدروبونيك -->
+                <article data-category="green" class="portfolio-item elevate-card bg-[#F8FAF9] rounded-3xl border border-slate-200 overflow-hidden flex flex-col">
+                    <div class="h-48 bg-gradient-to-br from-[#0F3D2E] via-[#14533E] to-[#16A34A] p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-start">
+                            <span class="px-3 py-1 rounded-lg bg-white/15 backdrop-blur-sm text-white text-xs font-bold" data-i18n="catGreen">مشاريع الاقتصاد الأخضر</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-black/25 text-emerald-100 text-[11px] font-medium flex items-center gap-1">
+                                <i data-lucide="image" class="w-3.5 h-3.5"></i>
+                                <span data-i18n="photoSlot">مساحة صورة ميدانية</span>
+                            </span>
+                        </div>
+                        <div class="text-white/95">
+                            <i data-lucide="droplets" class="w-10 h-10 opacity-90"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-extrabold text-slate-900 mb-2" data-i18n="p1Title">مشاريع الزراعة المائية (الهيدروبونيك)</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4" data-i18n="p1Short">
+                                إرشاد وتطوير نماذج أعمال مشاريع الزراعة المائية الموفرة للمياه لرفع الإنتاجية الزراعية المستدامة.
+                            </p>
+                        </div>
+                        <button onclick="openPortfolioModal(0)" class="w-full py-2.5 px-4 rounded-xl bg-white border border-slate-200 hover:border-[#16A34A] text-[#0F3D2E] font-bold text-xs flex items-center justify-center gap-2 transition-colors">
+                            <span data-i18n="viewDetails">عرض تفاصيل المسار</span>
+                            <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 2. إنتاج الفطر المحاري -->
+                <article data-category="green" class="portfolio-item elevate-card bg-[#F8FAF9] rounded-3xl border border-slate-200 overflow-hidden flex flex-col">
+                    <div class="h-48 bg-gradient-to-br from-[#072219] via-[#0F3D2E] to-teal-700 p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-start">
+                            <span class="px-3 py-1 rounded-lg bg-white/15 backdrop-blur-sm text-white text-xs font-bold" data-i18n="catGreen">مشاريع الاقتصاد الأخضر</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-black/25 text-emerald-100 text-[11px] font-medium flex items-center gap-1">
+                                <i data-lucide="image" class="w-3.5 h-3.5"></i>
+                                <span data-i18n="photoSlot">مساحة صورة ميدانية</span>
+                            </span>
+                        </div>
+                        <div class="text-emerald-300">
+                            <i data-lucide="sprout" class="w-10 h-10 opacity-90"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-extrabold text-slate-900 mb-2" data-i18n="p2Title">مشاريع إنتاج الفطر المحاري العضوي</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4" data-i18n="p2Short">
+                                تحليل التكاليف التشغيلية وقنوات التسويق لمشاريع زراعة الفطر كبديل غذائي مستدام وعالي القيمة.
+                            </p>
+                        </div>
+                        <button onclick="openPortfolioModal(1)" class="w-full py-2.5 px-4 rounded-xl bg-white border border-slate-200 hover:border-[#16A34A] text-[#0F3D2E] font-bold text-xs flex items-center justify-center gap-2 transition-colors">
+                            <span data-i18n="viewDetails">عرض تفاصيل المسار</span>
+                            <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 3. إنتاج السماد العضوي الكمبوست -->
+                <article data-category="green" class="portfolio-item elevate-card bg-[#F8FAF9] rounded-3xl border border-slate-200 overflow-hidden flex flex-col">
+                    <div class="h-48 bg-gradient-to-br from-emerald-900 via-teal-800 to-[#16A34A] p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-start">
+                            <span class="px-3 py-1 rounded-lg bg-white/15 backdrop-blur-sm text-white text-xs font-bold" data-i18n="catGreen">مشاريع الاقتصاد الأخضر</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-black/25 text-emerald-100 text-[11px] font-medium flex items-center gap-1">
+                                <i data-lucide="image" class="w-3.5 h-3.5"></i>
+                                <span data-i18n="photoSlot">مساحة صورة ميدانية</span>
+                            </span>
+                        </div>
+                        <div class="text-white/95">
+                            <i data-lucide="recycle" class="w-10 h-10 opacity-90"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-extrabold text-slate-900 mb-2" data-i18n="p3Title">إنتاج السماد العضوي (الكمبوست)</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4" data-i18n="p3Short">
+                                تدوير المخلفات الزراعية والعضوية وتحويلها إلى أسمدة صديقة للتربة مع بناء خطط التوزيع للمزارعين.
+                            </p>
+                        </div>
+                        <button onclick="openPortfolioModal(2)" class="w-full py-2.5 px-4 rounded-xl bg-white border border-slate-200 hover:border-[#16A34A] text-[#0F3D2E] font-bold text-xs flex items-center justify-center gap-2 transition-colors">
+                            <span data-i18n="viewDetails">عرض تفاصيل المسار</span>
+                            <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 4. منتجات النحل والعسل -->
+                <article data-category="startup" class="portfolio-item elevate-card bg-[#F8FAF9] rounded-3xl border border-slate-200 overflow-hidden flex flex-col">
+                    <div class="h-48 bg-gradient-to-br from-amber-900 via-amber-800 to-[#D97706] p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-start">
+                            <span class="px-3 py-1 rounded-lg bg-white/15 backdrop-blur-sm text-white text-xs font-bold" data-i18n="catStartup">المشاريع الريادية</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-black/25 text-amber-100 text-[11px] font-medium flex items-center gap-1">
+                                <i data-lucide="image" class="w-3.5 h-3.5"></i>
+                                <span data-i18n="photoSlot">مساحة صورة ميدانية</span>
+                            </span>
+                        </div>
+                        <div class="text-amber-200">
+                            <i data-lucide="hexagon" class="w-10 h-10 opacity-90"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-extrabold text-slate-900 mb-2" data-i18n="p4Title">تطوير مشاريع منتجات النحل والعسل</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4" data-i18n="p4Short">
+                                تحسين سلاسل القيمة والتعبئة والتغليف والتسويق لمشاريع تربية النحل وإنتاج العسل ومشتقاته.
+                            </p>
+                        </div>
+                        <button onclick="openPortfolioModal(3)" class="w-full py-2.5 px-4 rounded-xl bg-white border border-slate-200 hover:border-[#16A34A] text-[#0F3D2E] font-bold text-xs flex items-center justify-center gap-2 transition-colors">
+                            <span data-i18n="viewDetails">عرض تفاصيل المسار</span>
+                            <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 5. المشاريع الحرفية والإنتاجية الصغيرة -->
+                <article data-category="startup" class="portfolio-item elevate-card bg-[#F8FAF9] rounded-3xl border border-slate-200 overflow-hidden flex flex-col">
+                    <div class="h-48 bg-gradient-to-br from-slate-900 via-[#0F3D2E] to-slate-800 p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-start">
+                            <span class="px-3 py-1 rounded-lg bg-white/15 backdrop-blur-sm text-white text-xs font-bold" data-i18n="catStartup">المشاريع الريادية</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-black/25 text-emerald-100 text-[11px] font-medium flex items-center gap-1">
+                                <i data-lucide="image" class="w-3.5 h-3.5"></i>
+                                <span data-i18n="photoSlot">مساحة صورة ميدانية</span>
+                            </span>
+                        </div>
+                        <div class="text-amber-400">
+                            <i data-lucide="sparkles" class="w-10 h-10 opacity-90"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-extrabold text-slate-900 mb-2" data-i18n="p5Title">المشاريع الحرفية والإنتاجية المستدامة</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4" data-i18n="p5Short">
+                                مرافقة المشاريع الصغيرة الحرفية والخدمية في التسعير، إدارة التدفقات النقدية، والتوسع السوقي.
+                            </p>
+                        </div>
+                        <button onclick="openPortfolioModal(4)" class="w-full py-2.5 px-4 rounded-xl bg-white border border-slate-200 hover:border-[#16A34A] text-[#0F3D2E] font-bold text-xs flex items-center justify-center gap-2 transition-colors">
+                            <span data-i18n="viewDetails">عرض تفاصيل المسار</span>
+                            <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 6. برامج التدريب في إدارة المشاريع (5 مجموعات + 200 أونلاين) -->
+                <article data-category="training" class="portfolio-item elevate-card bg-[#F8FAF9] rounded-3xl border border-slate-200 overflow-hidden flex flex-col">
+                    <div class="h-48 bg-gradient-to-br from-[#0F3D2E] via-slate-900 to-[#14533E] p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-start">
+                            <span class="px-3 py-1 rounded-lg bg-white/15 backdrop-blur-sm text-white text-xs font-bold" data-i18n="catTraining">التدريب والإرشاد</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-black/25 text-emerald-100 text-[11px] font-medium flex items-center gap-1">
+                                <i data-lucide="users" class="w-3.5 h-3.5"></i>
+                                <span>+200 & 5 Groups</span>
+                            </span>
+                        </div>
+                        <div class="text-emerald-300">
+                            <i data-lucide="presentation" class="w-10 h-10 opacity-90"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-extrabold text-slate-900 mb-2" data-i18n="p6Title">برامج التدريب في إدارة المشاريع والريادة</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4" data-i18n="p6Short">
+                                تنفيذ 5 مجموعات إرشادية ميدانية (3 أشهر/مجموعة) وتدريب أكثر من 200 رائد أعمال عبر الإنترنت.
+                            </p>
+                        </div>
+                        <button onclick="openPortfolioModal(5)" class="w-full py-2.5 px-4 rounded-xl bg-white border border-slate-200 hover:border-[#16A34A] text-[#0F3D2E] font-bold text-xs flex items-center justify-center gap-2 transition-colors">
+                            <span data-i18n="viewDetails">عرض تفاصيل المسار</span>
+                            <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. قسم 05 — تواصل معي واحجز استشارة (Contact & Booking) ==================== -->
+    <section id="contact" class="py-20 lg:py-24 bg-[#072219] text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-[30rem] h-[30rem] bg-[#16A34A]/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-[#D97706]/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- العمود الأيمن: قنوات التواصل المباشر بضغطة زر (5 أعمدة) -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-emerald-300 font-extrabold text-sm">
+                        <span class="px-2.5 py-0.5 rounded-md bg-white/10 text-emerald-200">05</span>
+                        <span data-i18n="sec05Tag">تواصل معي واحجز استشارة</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-black leading-tight" data-i18n="sec05Title">
+                        لنعمل معاً على تطوير مشروعك أو برنامجك التدريبي
+                    </h2>
+                    <p class="text-emerald-100/85 text-base leading-relaxed" data-i18n="sec05Desc">
+                        يسعدني التواصل المباشر مع رواد الأعمال، الحاضنات، والمنظمات الداعمة لترتيب جلسات الإرشاد، تحليل المشاريع، أو طلب السيرة الذاتية والشهادات.
+                    </p>
+
+                    <!-- بطاقات الاتصال المباشر -->
+                    <div class="space-y-4 pt-2">
+                        <!-- بطاقة واتساب -->
+                        <a href="https://wa.me/967777578260" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 transition-all group">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-[#16A34A] text-white flex items-center justify-center shrink-0 shadow-md">
+                                    <i data-lucide="message-circle" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs text-emerald-300 font-bold" data-i18n="waLabel">تواصل مباشر عبر واتساب</div>
+                                    <div class="font-black text-base sm:text-lg tracking-wider" dir="ltr">777578260</div>
+                                </div>
+                            </div>
+                            <i data-lucide="external-link" class="w-5 h-5 text-emerald-300 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+
+                        <!-- بطاقة البريد الإلكتروني -->
+                        <a href="mailto:lalqtwy42@gmail.com" class="flex items-center justify-between p-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 transition-all group">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-[#D97706] text-white flex items-center justify-center shrink-0 shadow-md">
+                                    <i data-lucide="mail" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs text-amber-200 font-bold" data-i18n="emailLabel">البريد الإلكتروني الرسمي</div>
+                                    <div class="font-bold text-sm sm:text-base break-all" dir="ltr">lalqtwy42@gmail.com</div>
+                                </div>
+                            </div>
+                            <i data-lucide="arrow-up-left" class="w-5 h-5 text-amber-300"></i>
+                        </a>
+
+                        <!-- بطاقة الموقع الجغرافي -->
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10">
+                            <div class="w-12 h-12 rounded-xl bg-white/10 text-emerald-300 flex items-center justify-center shrink-0">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs text-emerald-300 font-bold" data-i18n="locLabel">نطاق العمل والخدمات</div>
+                                <div class="font-bold text-sm sm:text-base" data-i18n="locVal">صنعاء - اليمن (حضوري وعن بُعد أونلاين)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- العمود الأيسر: النموذج التفاعلي الذكي للإرسال عبر واتساب أو البريد (7 أعمدة) -->
+                <div class="lg:col-span-7">
+                    <form id="booking-form" class="bg-white text-slate-900 rounded-3xl p-7 sm:p-10 shadow-2xl space-y-5">
+                        <div class="border-b border-slate-100 pb-4">
+                            <h3 class="text-xl sm:text-2xl font-black text-slate-900" data-i18n="formTitle">
+                                نموذج حجز استشارة / إرشاد / برنامج تدريبي
+                            </h3>
+                            <p class="text-slate-500 text-sm mt-1" data-i18n="formSub">
+                                حدد نوع الخدمة واكتب نبذة مختصرة، ثم اختر الإرسال الفوري عبر واتساب أو البريد الإلكتروني.
+                            </p>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-700 mb-2" data-i18n="lblName">الاسم الكامل *</label>
+                                <input type="text" id="client-name" required placeholder="مثال: محمد العولقي" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[#0F3D2E] focus:ring-2 focus:ring-[#0F3D2E]/20 outline-none text-sm transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-700 mb-2" data-i18n="lblOrg">اسم المشروع أو الجهة / الحاضنة</label>
+                                <input type="text" id="client-org" placeholder="اسم مشروعك أو المنظمة" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[#0F3D2E] focus:ring-2 focus:ring-[#0F3D2E]/20 outline-none text-sm transition-all">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-extrabold text-slate-700 mb-2" data-i18n="lblType">نوع الطلب المطلوب *</label>
+                            <select id="request-type" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[#0F3D2E] focus:ring-2 focus:ring-[#0F3D2E]/20 outline-none text-sm bg-white font-semibold transition-all">
+                                <option value="إرشاد فردي لمشروع صغير">إرشاد فردي لمشروع صغير</option>
+                                <option value="استشارة وتطوير مشروع اقتصاد أخضر">استشارة وتطوير مشروع اقتصاد أخضر</option>
+                                <option value="تحليل مشروع أو إعداد نموذج عمل">تحليل مشروع أو إعداد نموذج عمل</option>
+                                <option value="تنفيذ برنامج تدريبي / ورشة عمل">تنفيذ برنامج تدريبي / ورشة عمل</option>
+                                <option value="طلب السيرة الذاتية ونسخ الشهادات الرسمية">طلب السيرة الذاتية ونسخ الشهادات الرسمية</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-extrabold text-slate-700 mb-2" data-i18n="lblMsg">تفاصيل مختصرة عن المشروع أو الطلب *</label>
+                            <textarea id="client-msg" rows="4" required placeholder="اكتب وصفاً مختصراً لمشروعك أو طبيعة الاستشارة المطلوبة..." class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[#0F3D2E] focus:ring-2 focus:ring-[#0F3D2E]/20 outline-none text-sm transition-all"></textarea>
+                        </div>
+
+                        <!-- أزرار الإرسال الذكي -->
+                        <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <button type="button" onclick="sendViaWhatsApp()" class="py-4 px-5 rounded-2xl bg-[#16A34A] hover:bg-emerald-700 text-white font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-600/20 flex items-center justify-center gap-2 transition-all">
+                                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                                <span data-i18n="btnSendWa">إرسال عبر واتساب الآن</span>
+                            </button>
+                            <button type="button" onclick="sendViaEmail()" class="py-4 px-5 rounded-2xl bg-[#0F3D2E] hover:bg-[#14533E] text-white font-extrabold text-sm sm:text-base shadow-lg shadow-[#0F3D2E]/20 flex items-center justify-center gap-2 transition-all">
+                                <i data-lucide="mail" class="w-5 h-5"></i>
+                                <span data-i18n="btnSendEmail">إرسال عبر البريد الإلكتروني</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. التذييل (Footer) ==================== -->
+    <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-[#0F3D2E] text-white flex items-center justify-center font-black text-sm">
+                    <span data-i18n="logoInitials">ع ق</span>
+                </div>
+                <span class="font-bold text-white text-xs sm:text-sm" data-i18n="footerBrand">
+                    علي القطوي — مرشد ومستشار ومدرب ريادة الأعمال والاقتصاد الأخضر
+                </span>
+            </div>
+            <div class="text-xs text-slate-500">
+                © <span id="year-span"></span> <span data-i18n="footerRights">جميع الحقوق محفوظة.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== زر الواتساب العائم (Floating WhatsApp Button) ==================== -->
+    <a href="https://wa.me/967777578260" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب" class="whatsapp-float fixed bottom-6 right-6 z-40 flex items-center gap-2.5 bg-[#16A34A] hover:bg-emerald-700 text-white px-4 py-3.5 rounded-full shadow-2xl transition-transform hover:scale-105">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+        <span class="hidden sm:inline font-extrabold text-sm" data-i18n="floatWa">تواصل واتساب</span>
+    </a>
+
+    <!-- ==================== نافذة منبثقة (Modal) لعرض تفاصيل المعرض ==================== -->
+    <div id="portfolio-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/65 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-7 sm:p-8 shadow-2xl border border-slate-200 relative">
+            <button onclick="closePortfolioModal()" class="absolute top-5 left-5 w-9 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center transition-colors">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <span id="m-cat" class="inline-block px-3 py-1 rounded-lg bg-emerald-50 text-[#0F3D2E] text-xs font-extrabold mb-3">التصنيف</span>
+            <h3 id="m-title" class="text-xl sm:text-2xl font-black text-slate-900 mb-3">العنوان</h3>
+            <p id="m-body" class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">التفاصيل</p>
+            <div class="flex flex-wrap justify-end gap-3">
+                <button onclick="closePortfolioModal()" class="px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-sm" data-i18n="closeBtn">إغلاق</button>
+                <a href="#contact" onclick="closePortfolioModal()" class="px-5 py-2.5 rounded-xl bg-[#0F3D2E] hover:bg-[#14533E] text-white font-bold text-sm" data-i18n="bookSimilar">اطلب استشارة مماثلة</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== إشعار منبثق (Toast) ==================== -->
+    <div id="toast-box" class="fixed bottom-6 left-6 z-50 hidden items-center gap-3 bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-700 text-xs sm:text-sm font-bold">
+        <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400"></i>
+        <span id="toast-text">تم النسخ بنجاح</span>
+    </div>
+
+    <!-- ==================== البرمجة التفاعلية والترجمة (JavaScript) ==================== -->
+    <script>
+        // تفعيل الأيقونات
+        lucide.createIcons();
+        document.getElementById('year-span').textContent = new Date().getFullYear();
+
+        // إدارة قائمة الجوال
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(a => {
+            a.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // دالة الإشعارات
+        function showToast(msg) {
+            const box = document.getElementById('toast-box');
+            document.getElementById('toast-text').textContent = msg;
+            box.classList.remove('hidden');
+            box.classList.add('flex');
+            setTimeout(() => {
+                box.classList.add('hidden');
+                box.classList.remove('flex');
+            }, 3500);
+        }
+
+        // نسخ رابط الصفحة
+        function copyPageLink() {
+            const temp = document.createElement('input');
+            temp.value = window.location.href;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            showToast(currentLang === 'ar' ? 'تم نسخ رابط الموقع بنجاح!' : 'Page link copied to clipboard!');
+        }
+
+        // بيانات نافذة تفاصيل المشاريع باللغتين
+        const portfolioDetails = [
+            {
+                ar: {
+                    cat: 'مشاريع الاقتصاد الأخضر',
+                    title: 'مشاريع الزراعة المائية (الهيدروبونيك)',
+                    body: 'تقديم الإرشاد الفني والإداري لمشاريع الزراعة المائية الحديثة، بما يشمل دراسة الجدوى، تقليل استهلاك المياه، وتحديد قنوات البيع للمنتجات الزراعية النظيفة. (مساحة مهيأة لإرفاق صور التقارير الميدانية لاحقاً).'
+                },
+                en: {
+                    cat: 'Green Economy Projects',
+                    title: 'Hydroponic Farming Ventures',
+                    body: 'Providing technical and business mentoring for modern water-saving hydroponic farms, covering feasibility analysis, cost optimization, and market linkages.'
+                }
+            },
+            {
+                ar: {
+                    cat: 'مشاريع الاقتصاد الأخضر',
+                    title: 'مشاريع إنتاج الفطر المحاري العضوي',
+                    body: 'مرافقة رواد الأعمال في تأسيس وتطوير وحدات إنتاج الفطر المحاري، وتحسين دورة الإنتاج والتسويق كمشروع صديق للبيئة وعالي الجدوى الاقتصادية.'
+                },
+                en: {
+                    cat: 'Green Economy Projects',
+                    title: 'Organic Oyster Mushroom Production',
+                    body: 'Mentoring entrepreneurs in establishing and scaling oyster mushroom production units, optimizing operational cycles and local market distribution.'
+                }
+            },
+            {
+                ar: {
+                    cat: 'مشاريع الاقتصاد الأخضر',
+                    title: 'إنتاج السماد العضوي (الكمبوست)',
+                    body: 'تحليل وتطوير مشاريع إعادة تدوير المخلفات الزراعية والعضوية لإنتاج أسمدة طبيعية تدعم الزراعة المستدامة وتقلل التلوث البيئي.'
+                },
+                en: {
+                    cat: 'Green Economy Projects',
+                    title: 'Organic Compost Production',
+                    body: 'Analyzing and mentoring agricultural waste recycling projects that produce organic compost for sustainable farming and environmental protection.'
+                }
+            },
+            {
+                ar: {
+                    cat: 'المشاريع الريادية',
+                    title: 'تطوير مشاريع منتجات النحل والعسل',
+                    body: 'إرشاد أصحاب مشاريع تربية النحل وإنتاج العسل لتطوير الهوية التجارية، تحسين التعبئة والتغليف، والتوسع في الأسواق المحلية والإقليمية.'
+                },
+                en: {
+                    cat: 'Entrepreneurial Startups',
+                    title: 'Beekeeping & Honey Value-Chain Projects',
+                    body: 'Guiding beekeeping and honey entrepreneurs on value-chain enhancement, packaging standards, pricing, and market expansion.'
+                }
+            },
+            {
+                ar: {
+                    cat: 'المشاريع الريادية',
+                    title: 'المشاريع الحرفية والإنتاجية المستدامة',
+                    body: 'دعم المشاريع الصغيرة الحرفية والخدمية في تنظيم الحسابات، تسعير المنتجات، وبناء خطط نمو واقعية قابلة للتمويل.'
+                },
+                en: {
+                    cat: 'Entrepreneurial Startups',
+                    title: 'Sustainable Craft & Small Enterprises',
+                    body: 'Supporting small craft and service businesses with financial organization, product pricing, and bankable growth plans.'
+                }
+            },
+            {
+                ar: {
+                    cat: 'التدريب والإرشاد',
+                    title: 'برامج التدريب في إدارة المشاريع والريادة',
+                    body: 'تنفيذ 5 مجموعات إرشادية متكاملة (3 أشهر لكل مجموعة × 3 رواد أعمال) ضمن عقد لمدة عامين، بالإضافة إلى تدريب أكثر من 200 رائد أعمال عبر الإنترنت.'
+                },
+                en: {
+                    cat: 'Training & Mentoring',
+                    title: 'Project Management & Entrepreneurship Training',
+                    body: 'Delivered 5 structured mentoring cohorts (3 months each × 3 entrepreneurs) under a 2-year contract, plus online training for 200+ entrepreneurs.'
+                }
+            }
+        ];
+
+        function openPortfolioModal(index) {
+            const item = portfolioDetails[index][currentLang];
+            document.getElementById('m-cat').textContent = item.cat;
+            document.getElementById('m-title').textContent = item.title;
+            document.getElementById('m-body').textContent = item.body;
+            const modal = document.getElementById('portfolio-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closePortfolioModal() {
+            const modal = document.getElementById('portfolio-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        document.getElementById('portfolio-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'portfolio-modal') closePortfolioModal();
+        });
+
+        // تصفية معرض الأعمال
+        function filterPortfolio(category, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => {
+                b.classList.remove('bg-[#0F3D2E]', 'text-white');
+                b.classList.add('bg-slate-100', 'text-slate-700');
+            });
+            btn.classList.remove('bg-slate-100', 'text-slate-700');
+            btn.classList.add('bg-[#0F3D2E]', 'text-white');
+
+            document.querySelectorAll('.portfolio-item').forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // الإرسال المباشر عبر واتساب من النموذج
+        function sendViaWhatsApp() {
+            const name = document.getElementById('client-name').value.trim();
+            const org = document.getElementById('client-org').value.trim();
+            const type = document.getElementById('request-type').value;
+            const msg = document.getElementById('client-msg').value.trim();
+
+            if (!name || !msg) {
+                showToast(currentLang === 'ar' ? 'يرجى إدخال الاسم وتفاصيل الطلب أولاً' : 'Please enter your name and request details');
+                return;
+            }
+
+            const text = `السلام عليكم أ. علي القطوي،\n*الاسم:* ${name}\n${org ? `*المشروع / الجهة:* ${org}\n` : ''}*نوع الطلب:* ${type}\n*التفاصيل:* ${msg}`;
+            const url = `https://wa.me/967777578260?text=${encodeURIComponent(text)}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+
+        // الإرسال المباشر عبر البريد الإلكتروني من النموذج
+        function sendViaEmail() {
+            const name = document.getElementById('client-name').value.trim();
+            const org = document.getElementById('client-org').value.trim();
+            const type = document.getElementById('request-type').value;
+            const msg = document.getElementById('client-msg').value.trim();
+
+            if (!name || !msg) {
+                showToast(currentLang === 'ar' ? 'يرجى إدخال الاسم وتفاصيل الطلب أولاً' : 'Please enter your name and request details');
+                return;
+            }
+
+            const subject = `طلب ${type} - من ${name}`;
+            const body = `السلام عليكم أ. علي القطوي،\n\nالاسم: ${name}\n${org ? `المشروع / الجهة: ${org}\n` : ''}نوع الطلب: ${type}\n\nالتفاصيل:\n${msg}`;
+            window.location.href = `mailto:lalqtwy42@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        }
+
+        // ==================== قاموس الترجمة الكامل (عربي / English) ====================
+        let currentLang = 'ar';
+        const translations = {
+            ar: {
+                logoInitials: 'ع ق',
+                brandName: 'علي القطوي',
+                brandTagline: 'إرشاد • استشارات • اقتصاد أخضر',
+                navAbout: 'نبذة والمنهجية',
+                navImpact: 'الأثر',
+                navServices: 'الخدمات',
+                navPortfolio: 'المشاريع والأعمال',
+                navContact: 'تواصل معي',
+                copyBtn: 'نسخ الرابط',
+                navWhatsapp: 'واتساب مباشر',
+                navAboutMob: '01. نبذة ومنهجية الإرشاد',
+                navImpactMob: '02. أرقام الأثر الميداني',
+                navServicesMob: '03. الخدمات الاستشارية والتدريبية',
+                navPortfolioMob: '04. معرض المشاريع والأعمال',
+                navContactMob: '05. تواصل معي واحجز استشارة',
+                heroBadge: 'متاح للإرشاد الفردي، الاستشارات، وتنفيذ البرامج التدريبية',
+                heroFirstName: 'علي',
+                heroLastName: 'القطوي',
+                heroSubtitle: 'مرشد، ومستشار، ومدرب في ريادة الأعمال والمشاريع الصغيرة ومشاريع الاقتصاد الأخضر',
+                heroDesc: 'أساعد رواد الأعمال، والمبادرات الشبابية، والحاضنات والمنظمات الداعمة على تحويل الأفكار الريادية والمشاريع الخضراء إلى مشاريع مستدامة وقابلة للنمو، عبر التحليل المعمّق، والإرشاد التطبيقي، والتدريب المتخصص.',
+                heroCtaPrimary: 'تواصل عبر واتساب',
+                heroCtaSecondary: 'استعرض الأثر والخدمات',
+                heroStat1: 'مشروعاً في الإرشاد المباشر',
+                heroStat2: 'رائد أعمال أونلاين',
+                heroStat3: 'مجموعات إرشادية متكاملة',
+                badgeGreenTitle: '9 مشاريع خضراء',
+                badgeGreenSub: 'إرشاد وتطوير مستدام',
+                badgeExp: 'خبرة ميدانية واستشارية',
+                partnersTitle: 'جهات وحاضنات أعمال وبرامج تنموية تم التعاون والعمل معها',
+                partner1: 'مؤسسة ريادة',
+                partner2: 'حاضنة بناء',
+                partner3: 'بنك الأمل',
+                partner4: 'برامج الاقتصاد الأخضر',
+                sec01Tag: 'من أنا ومنهجيتي في الإرشاد',
+                sec01Title: 'منهجية تطبيقية تجمع بين تحليل المشاريع والمرافقة المستمرة',
+                aboutP1: 'أعمل كمرشد ومستشار ومدرب متخصص في تمكين رواد الأعمال وأصحاب المشاريع الصغيرة، مع تركيز خاص على مشاريع الاقتصاد الأخضر والمبادرات المستدامة ذات الأثر البيئي والاقتصادي الملموس.',
+                aboutP2: 'ترتكز منهجيتي على تشخيص واقع كل مشروع بدقة، وتفكيك التحديات الإدارية والتشغيلية والتسويقية، وتقديم التدريب العملي في إدارة المشاريع، ريادة الأعمال، والاقتصاد الأخضر سواء عبر المرافقة الميدانية المباشرة أو الجلسات التفاعلية عبر الإنترنت (أونلاين).',
+                skillsTitle: 'مجالات التخصص والخبرة:',
+                skill1: 'تحليل المشاريع الصغيرة',
+                skill2: 'مشاريع الاقتصاد الأخضر',
+                skill3: 'إدارة المشاريع',
+                skill4: 'نماذج الأعمال ودراسة الجدوى',
+                skill5: 'تأهيل الرياديين للمنح والتمويل',
+                skill6: 'التدريب الحضوري والأونلاين',
+                qualTitle: 'المؤهلات والاعتمادات المهنية',
+                cvNoteBadge: 'السيرة الذاتية ونسخ الشهادات الرسمية متاحة عند الطلب',
+                qual1: 'اعتمادات وخبرات متخصصة في إدارة المشاريع، ريادة الأعمال، وتطوير نماذج الأعمال للمشاريع الصغيرة.',
+                qual2: 'خبرة استشارية وتدريبية معتمدة في توجيه المشاريع الخضراء والاستدامة البيئية بالتعاون مع الحاضنات.',
+                methodBadge: 'منهجية الإرشاد التطبيقي (عقد لمدة عامين)',
+                methodTitle: 'نموذج المجموعات الإرشادية المكثفة',
+                methodDesc: 'تنفيذ برنامج إرشاد وتدريب منظم في إدارة المشاريع، ريادة الأعمال، والاقتصاد الأخضر وفق خطة زمنية دقيقة لضمان أقصى أثر لكل رائد أعمال:',
+                step1Title: 'مجموعات إرشادية وتدريبية',
+                step1Sub: 'نُفذت بنجاح على مدار عقد لمدة عامين',
+                step2Title: 'أشهر مرافقة لكل مجموعة',
+                step2Sub: 'جلسات أسبوعية وتحليل مستمر لتطور الأداء',
+                step3Title: 'رواد أعمال في كل مجموعة',
+                step3Sub: 'بإجمالي 15 رائد أعمال (9 خضراء + 6 ريادية)',
+                sec02Tag: 'أرقام الأثر والنتائج',
+                sec02Title: 'مؤشرات حقيقية تعكس الأثر الميداني والرقمي',
+                metric1Title: 'رائد أعمال (إرشاد مباشر)',
+                metric1Sub: '9 مشاريع اقتصاد أخضر + 6 مشاريع ريادية',
+                metric2Title: 'مجموعات إرشادية متكاملة',
+                metric2Sub: '3 أشهر لكل مجموعة × 3 رواد أعمال',
+                metric3Title: 'رائد أعمال أونلاين',
+                metric3Sub: 'مستفيدون في برامج التدريب والإرشاد عن بُعد',
+                metric4Title: 'مسارات استشارية وتدريبية',
+                metric4Sub: 'إرشاد، تحليل، اقتصاد أخضر، وبناء قدرات',
+                breakdownTitle: 'توزيع المشاريع في برنامج الإرشاد والتوجيه المباشر (15 مشروعاً)',
+                breakdownSub: 'تركيز استراتيجي على مشاريع الاقتصاد الأخضر المستدامة بنسبة 60% إلى جانب المشاريع الريادية بنسبة 40%',
+                greenShare: '9 مشاريع اقتصاد أخضر (60%)',
+                startupShare: '6 مشاريع ريادية (40%)',
+                sec03Tag: 'الخدمات الاستشارية والتدريبية',
+                sec03Title: 'كيف أساعد رواد الأعمال والحاضنات والمنظمات؟',
+                sec03Desc: 'أربعة مسارات متكاملة صُممت لنقل المشاريع من مرحلة الفكرة أو التعثر إلى الاستقرار والنمو المستدام.',
+                srv1Title: 'الإرشاد وتوجيه رواد الأعمال',
+                srv1Desc: 'مرافقة أصحاب المشاريع الصغيرة والناشئة عبر جلسات إرشادية فردية ومجموعات منظمة لتشخيص التحديات، تصحيح المسار التشغيلي، وبناء خارطة طريق واضحة للنمو.',
+                srv1Tag1: 'جلسات فردية ومجموعات',
+                srv1Tag2: 'متابعة الأداء ربع السنوي',
+                srv2Title: 'الاستشارات وتحليل المشاريع',
+                srv2Desc: 'تقييم الأفكار والمشاريع القائمة، إعداد وتطوير نماذج الأعمال (BMC)، وتحليل الجوانب المالية والتسويقية لرفع جاهزية المشاريع للحصول على المنح والتمويل.',
+                srv2Tag1: 'تحليل الجدوى ونماذج الأعمال',
+                srv2Tag2: 'تقييم الجاهزية للتمويل',
+                srv3Title: 'تطوير مشاريع الاقتصاد الأخضر',
+                srv3Desc: 'دعم وتوجيه المشاريع الصديقة للبيئة والمستدامة (مثل الزراعة المائية، الفطر، الكمبوست، منتجات النحل، وإعادة التدوير) وربطها بسلاسل القيمة والأسواق.',
+                srv3Tag1: 'الاستدامة البيئية',
+                srv3Tag2: 'سلاسل القيمة الخضراء',
+                srv4Title: 'التدريب وبناء القدرات',
+                srv4Desc: 'تصميم وتنفيذ برامج تدريبية تفاعلية (حضورية وأونلاين) في إدارة المشاريع، ريادة الأعمال، الاقتصاد الأخضر، وتأهيل الرياديين للعرض أمام لجان التحكيم.',
+                srv4Tag1: 'إدارة المشاريع وريادة الأعمال',
+                srv4Tag2: 'تدريب حضوري وأونلاين',
+                sec04Tag: 'معرض الأعمال ونماذج المشاريع',
+                sec04Title: 'نماذج من المشاريع المُرشدة والبرامج التدريبية',
+                sec04Desc: 'استعرض نماذج من المشاريع الخضراء والريادية التي تمت مرافقتها، مع مساحات مهيأة لإضافة صور التقارير الميدانية مستقبلاً.',
+                filterAll: 'الكل (6)',
+                filterGreen: 'مشاريع الاقتصاد الأخضر',
+                filterStartup: 'المشاريع الريادية',
+                filterTraining: 'التدريب والإرشاد',
+                catGreen: 'مشاريع الاقتصاد الأخضر',
+                catStartup: 'المشاريع الريادية',
+                catTraining: 'التدريب والإرشاد',
+                photoSlot: 'مساحة صورة ميدانية',
+                viewDetails: 'عرض تفاصيل المسار',
+                p1Title: 'مشاريع الزراعة المائية (الهيدروبونيك)',
+                p1Short: 'إرشاد وتطوير نماذج أعمال مشاريع الزراعة المائية الموفرة للمياه لرفع الإنتاجية الزراعية المستدامة.',
+                p2Title: 'مشاريع إنتاج الفطر المحاري العضوي',
+                p2Short: 'تحليل التكاليف التشغيلية وقنوات التسويق لمشاريع زراعة الفطر كبديل غذائي مستدام وعالي القيمة.',
+                p3Title: 'إنتاج السماد العضوي (الكمبوست)',
+                p3Short: 'تدوير المخلفات الزراعية والعضوية وتحويلها إلى أسمدة صديقة للتربة مع بناء خطط التوزيع للمزارعين.',
+                p4Title: 'تطوير مشاريع منتجات النحل والعسل',
+                p4Short: 'تحسين سلاسل القيمة والتعبئة والتغليف والتسويق لمشاريع تربية النحل وإنتاج العسل ومشتقاته.',
+                p5Title: 'المشاريع الحرفية والإنتاجية المستدامة',
+                p5Short: 'مرافقة المشاريع الصغيرة الحرفية والخدمية في التسعير، إدارة التدفقات النقدية، والتوسع السوقي.',
+                p6Title: 'برامج التدريب في إدارة المشاريع والريادة',
+                p6Short: 'تنفيذ 5 مجموعات إرشادية ميدانية (3 أشهر/مجموعة) وتدريب أكثر من 200 رائد أعمال عبر الإنترنت.',
+                sec05Tag: 'تواصل معي واحجز استشارة',
+                sec05Title: 'لنعمل معاً على تطوير مشروعك أو برنامجك التدريبي',
+                sec05Desc: 'يسعدني التواصل المباشر مع رواد الأعمال، الحاضنات، والمنظمات الداعمة لترتيب جلسات الإرشاد، تحليل المشاريع، أو طلب السيرة الذاتية والشهادات.',
+                waLabel: 'تواصل مباشر عبر واتساب',
+                emailLabel: 'البريد الإلكتروني الرسمي',
+                locLabel: 'نطاق العمل والخدمات',
+                locVal: 'صنعاء - اليمن (حضوري وعن بُعد أونلاين)',
+                formTitle: 'نموذج حجز استشارة / إرشاد / برنامج تدريبي',
+                formSub: 'حدد نوع الخدمة واكتب نبذة مختصرة، ثم اختر الإرسال الفوري عبر واتساب أو البريد الإلكتروني.',
+                lblName: 'الاسم الكامل *',
+                lblOrg: 'اسم المشروع أو الجهة / الحاضنة',
+                lblType: 'نوع الطلب المطلوب *',
+                lblMsg: 'تفاصيل مختصرة عن المشروع أو الطلب *',
+                btnSendWa: 'إرسال عبر واتساب الآن',
+                btnSendEmail: 'إرسال عبر البريد الإلكتروني',
+                footerBrand: 'علي القطوي — مرشد ومستشار ومدرب ريادة الأعمال والاقتصاد الأخضر',
+                footerRights: 'جميع الحقوق محفوظة.',
+                floatWa: 'تواصل واتساب',
+                closeBtn: 'إغلاق',
+                bookSimilar: 'اطلب استشارة مماثلة'
+            },
+            en: {
+                logoInitials: 'AA',
+                brandName: 'Ali Al-Qatwi',
+                brandTagline: 'Mentoring • Consulting • Green Economy',
+                navAbout: 'About & Method',
+                navImpact: 'Impact',
+                navServices: 'Services',
+                navPortfolio: 'Projects',
+                navContact: 'Contact',
+                copyBtn: 'Copy Link',
+                navWhatsapp: 'WhatsApp',
+                navAboutMob: '01. About & Methodology',
+                navImpactMob: '02. Field & Digital Impact',
+                navServicesMob: '03. Consulting & Training Services',
+                navPortfolioMob: '04. Projects & Case Studies',
+                navContactMob: '05. Contact & Booking',
+                heroBadge: 'Available for 1-on-1 Mentoring, Consulting & Training Programs',
+                heroFirstName: 'Ali',
+                heroLastName: 'Al-Qatwi',
+                heroSubtitle: 'Mentor, Consultant & Trainer in Entrepreneurship, Small Businesses & Green Economy Projects',
+                heroDesc: 'I help entrepreneurs, youth initiatives, incubators, and development organizations transform business ideas and green startups into sustainable, scalable ventures through deep project analysis, hands-on mentoring, and specialized training.',
+                heroCtaPrimary: 'Chat on WhatsApp',
+                heroCtaSecondary: 'Explore Impact & Services',
+                heroStat1: 'Directly Mentored Ventures',
+                heroStat2: 'Online Entrepreneurs Trained',
+                heroStat3: 'Structured Mentoring Cohorts',
+                badgeGreenTitle: '9 Green Projects',
+                badgeGreenSub: 'Sustainable Mentoring',
+                badgeExp: 'Field & Advisory Expertise',
+                partnersTitle: 'Incubators, Financial Institutions & Green Programs Collaborated With',
+                partner1: 'Riyada Foundation',
+                partner2: 'Benaa Incubator',
+                partner3: 'Al-Amal Bank',
+                partner4: 'Green Economy Programs',
+                sec01Tag: 'About & Methodology',
+                sec01Title: 'A Practical Approach Combining Project Analysis & Continuous Mentoring',
+                aboutP1: 'I work as a specialized mentor, consultant, and trainer empowering entrepreneurs and small business owners, with a dedicated focus on Green Economy ventures and sustainable enterprises with tangible environmental and economic impact.',
+                aboutP2: 'My methodology is built on diagnosing project realities, resolving operational and marketing bottlenecks, and delivering practical training in Project Management, Entrepreneurship, and the Green Economy—both in-person and online.',
+                skillsTitle: 'Core Areas of Expertise:',
+                skill1: 'Small Business Analysis',
+                skill2: 'Green Economy Ventures',
+                skill3: 'Project Management',
+                skill4: 'Business Models & Feasibility',
+                skill5: 'Grant & Finance Readiness',
+                skill6: 'In-Person & Online Training',
+                qualTitle: 'Qualifications & Credentials',
+                cvNoteBadge: 'Full CV & Official Certificates Available Upon Request',
+                qual1: 'Specialized credentials and proven track record in project management, entrepreneurship, and SME business modeling.',
+                qual2: 'Accredited consulting and training experience guiding green enterprises in partnership with business incubators.',
+                methodBadge: 'Applied Mentoring Model (2-Year Contract)',
+                methodTitle: 'Structured Cohort Mentoring Framework',
+                methodDesc: 'Executed a disciplined mentoring and training program in Project Management, Entrepreneurship, and Green Economy across clear milestones:',
+                step1Title: 'Mentoring & Training Cohorts',
+                step1Sub: 'Successfully delivered over a 2-year contract',
+                step2Title: 'Months per Cohort',
+                step2Sub: 'Weekly sessions & continuous performance tracking',
+                step3Title: 'Entrepreneurs per Cohort',
+                step3Sub: 'Totaling 15 entrepreneurs (9 Green + 6 Startups)',
+                sec02Tag: 'Impact Metrics',
+                sec02Title: 'Measurable Results Across Field & Online Programs',
+                metric1Title: 'Entrepreneurs (Direct Mentoring)',
+                metric1Sub: '9 Green Economy + 6 Startup Ventures',
+                metric2Title: 'Mentoring Cohorts',
+                metric2Sub: '3 Months each × 3 Entrepreneurs',
+                metric3Title: 'Online Entrepreneurs',
+                metric3Sub: 'Trained & mentored via digital programs',
+                metric4Title: 'Advisory & Training Tracks',
+                metric4Sub: 'Mentoring, Analysis, Green Economy & Training',
+                breakdownTitle: 'Sectoral Distribution of Directly Mentored Ventures (15 Projects)',
+                breakdownSub: 'Strategic focus on sustainable Green Economy ventures (60%) alongside diverse entrepreneurial startups (40%)',
+                greenShare: '9 Green Economy Projects (60%)',
+                startupShare: '6 Entrepreneurial Startups (40%)',
+                sec03Tag: 'Services',
+                sec03Title: 'How I Support Entrepreneurs, Incubators & Organizations',
+                sec03Desc: 'Four integrated tracks designed to take ventures from early stage or stagnation to resilience and sustainable growth.',
+                srv1Title: 'Entrepreneur Mentoring & Coaching',
+                srv1Desc: 'Accompanying small and emerging business owners through 1-on-1 and cohort sessions to diagnose challenges, refine operations, and build clear growth roadmaps.',
+                srv1Tag1: '1-on-1 & Cohort Sessions',
+                srv1Tag2: 'Quarterly Progress Reviews',
+                srv2Title: 'Project Consulting & Business Analysis',
+                srv2Desc: 'Evaluating business ideas and active SMEs, developing Business Model Canvases (BMC), and analyzing financial and marketing readiness for grants and funding.',
+                srv2Tag1: 'Feasibility & BMC',
+                srv2Tag2: 'Grant & Finance Readiness',
+                srv3Title: 'Green Economy Venture Development',
+                srv3Desc: 'Supporting eco-friendly and sustainable ventures (Hydroponics, Mushroom farming, Composting, Beekeeping, Recycling) and linking them to green value chains.',
+                srv3Tag1: 'Environmental Sustainability',
+                srv3Tag2: 'Green Value Chains',
+                srv4Title: 'Training & Capacity Building',
+                srv4Desc: 'Designing and delivering interactive workshops (in-person and online) in project management, entrepreneurship, green economy, and pitch preparation.',
+                srv4Tag1: 'Project Management & Entrepreneurship',
+                srv4Tag2: 'In-Person & Online Delivery',
+                sec04Tag: 'Portfolio & Case Studies',
+                sec04Title: 'Mentored Venture Models & Training Programs',
+                sec04Desc: 'Explore key green and entrepreneurial tracks mentored, with dedicated slots ready for field report photography.',
+                filterAll: 'All (6)',
+                filterGreen: 'Green Economy Projects',
+                filterStartup: 'Entrepreneurial Startups',
+                filterTraining: 'Training & Mentoring',
+                catGreen: 'Green Economy',
+                catStartup: 'Entrepreneurial Startups',
+                catTraining: 'Training & Mentoring',
+                photoSlot: 'Field Photo Slot',
+                viewDetails: 'View Track Details',
+                p1Title: 'Hydroponic Farming Ventures',
+                p1Short: 'Mentoring and business model optimization for water-efficient hydroponic agriculture projects.',
+                p2Title: 'Organic Oyster Mushroom Production',
+                p2Short: 'Operational cost analysis and market channels for sustainable, high-value mushroom cultivation.',
+                p3Title: 'Organic Compost Production',
+                p3Short: 'Recycling agricultural and organic waste into eco-friendly fertilizers with farmer distribution plans.',
+                p4Title: 'Beekeeping & Honey Value-Chain',
+                p4Short: 'Enhancing value chains, packaging, and marketing strategies for beekeeping and honey enterprises.',
+                p5Title: 'Sustainable Craft & Small Enterprises',
+                p5Short: 'Supporting small craft and service businesses with pricing, cash-flow management, and market growth.',
+                p6Title: 'Project Management & Entrepreneurship Training',
+                p6Short: 'Delivered 5 field mentoring cohorts (3 months each) and trained 200+ entrepreneurs online.',
+                sec05Tag: 'Contact & Booking',
+                sec05Title: 'Let’s Work Together on Your Venture or Training Program',
+                sec05Desc: 'Reach out directly to schedule mentoring sessions, project consultations, training workshops, or to request my CV and certificates.',
+                waLabel: 'Direct WhatsApp',
+                emailLabel: 'Official Email',
+                locLabel: 'Location & Reach',
+                locVal: 'Sana’a, Yemen (In-Person & Online Worldwide)',
+                formTitle: 'Book a Consultation / Mentoring / Training',
+                formSub: 'Select your service type, add a brief note, and send directly via WhatsApp or Email.',
+                lblName: 'Full Name *',
+                lblOrg: 'Project / Organization / Incubator',
+                lblType: 'Service Type *',
+                lblMsg: 'Brief Project or Request Details *',
+                btnSendWa: 'Send via WhatsApp Now',
+                btnSendEmail: 'Send via Email',
+                footerBrand: 'Ali Al-Qatwi — Entrepreneurship, SME & Green Economy Mentor & Consultant',
+                footerRights: 'All rights reserved.',
+                floatWa: 'WhatsApp',
+                closeBtn: 'Close',
+                bookSimilar: 'Request Similar Service'
+            }
+        };
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            const htmlEl = document.documentElement;
+            htmlEl.setAttribute('lang', currentLang);
+            htmlEl.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+            // تحديث زر اللغة
+            document.getElementById('lang-label').textContent = currentLang === 'ar' ? 'English' : 'عربي';
+            document.getElementById('lang-label-mobile').textContent = currentLang === 'ar' ? 'EN' : 'عربي';
+
+            // تحديث جميع النصوص المترجمة
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[currentLang][key]) {
+                    el.textContent = translations[currentLang][key];
+                }
+            });
+
+            showToast(currentLang === 'ar' ? 'تم التحويل إلى اللغة العربية' : 'Switched to English');
+        }
+    </script>
+</body>
+</html>
